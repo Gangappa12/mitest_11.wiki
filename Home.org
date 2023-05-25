@@ -1,0 +1,25 @@
+[Introduction](https://docs.github.com/en/issues/tracking-your-work-with-issues/quickstart#introduction)
+This guide demonstrates how to use GitHub Issues to plan and track a piece of work. In this guide, you will create a new issue and add a task list to track sub-tasks. You'll also learn how to add labels, milestones, assignees, and projects to communicate metadata about your issue.
+
+[Prerequisites](https://docs.github.com/en/issues/tracking-your-work-with-issues/quickstart#prerequisites)
+To create an issue, you need a repository. You can use an existing repository that you have write access to, or you can create a new repository. The repository must have issues enabled. For more information about creating a repository, see "[Creating a new repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository)." For more information about enabling issues if they are disabled in your repository, see "[Disabling issues](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/disabling-issues)."
+
+[Opening a blank issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/quickstart#opening-a-blank-issue)
+First, create an issue. There are multiple ways to create an issue; you can choose the most convenient method for your workflow. This example will use the GitHub UI. For more information about other ways to create an issue, see "[Creating an issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/creating-an-issue)."
+
+On GitHub.com, navigate to the main page of the repository.
+
+Under your repository name, click  Issues.
+
+Screenshot of the main page of a repository. In the horizontal navigation bar, a tab, labeled "Issues," is outlined in dark orange.
+
+Click New issue.
+
+In this example, we will start with a blank issue. Your repository may use issue templates and issue forms to encourage contributors to provide specific information. If your repository uses issue templates, click Open a blank issue.
+
+[Filling in information](https://docs.github.com/en/issues/tracking-your-work-with-issues/quickstart#filling-in-information)
+Give your issue a descriptive title. The title should convey at a glance what the issue is about.
+
+Add a description that explains the purpose of the issue, including any details that might help resolve the issue. For example, if this is a bug report, describe the steps to reproduce the bug, the expected result, and the actual result.
+
+You can use markdown to add formatting, links, emojis, and more. For more information, see "[Writing on GitHub](https://docs.github.com/en/get-started/writing-on-github)."
